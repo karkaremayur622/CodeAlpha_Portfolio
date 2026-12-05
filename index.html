@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio of Mayur Karkare — Frontend Developer (React.js) from Roha, Maharashtra."
+  />
+  <title>Mayur Karkare | Frontend Developer (React.js)</title>
+
+  <!-- Link to external stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- =========================================================
+       HEADER & STICKY NAVIGATION BAR
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <!-- Brand / Logo -->
+      <a href="#home" class="brand" aria-label="Mayur Karkare Home">
+        <span class="brand-mark">&lt;MK /&gt;</span>
+        <span class="brand-name">Mayur Karkare</span>
+      </a>
+
+      <!-- Navigation Links (Collapsible on mobile) -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Right-side Controls: Theme Toggle + Mobile Hamburger Button -->
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle dark mode"
+          title="Toggle dark/light mode"
+        >
+          <!-- Sun icon (shown in dark mode) -->
+          <svg
+            class="icon-sun"
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+
+          <!-- Moon icon (shown in light mode) -->
+          <svg
+            class="icon-moon"
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- Mobile Hamburger Menu Button -->
+        <button
+          type="button"
+          class="hamburger"
+          id="hamburger"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- =========================================================
+       MAIN CONTENT
+       ========================================================= -->
+  <main>
+    <!-- 1. HOME / HERO SECTION -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-title">Mayur Karkare</h1>
+          <h2 class="hero-subtitle">Frontend Developer (React.js)</h2>
+          <p class="hero-description">
+            Recent B.Sc. IT graduate from Roha, Maharashtra. I build responsive
+            web apps with React.js and JavaScript.
+          </p>
+
+          <!-- Primary Call-to-Action Buttons -->
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <!-- Replace "#" with the path to your resume PDF (e.g., "./resume.pdf") -->
+            <a
+              href="Mayur_Karkare_Resume (1).pdf"
+              class="btn btn-outline"
+              id="resume-btn"
+              aria-label="Download Resume"
+            >
+              Download Resume
+            </a>
+          </div>
+
+          <!-- Optional feedback note when placeholder Resume button is clicked -->
+          <p class="resume-note" id="resume-note" role="status" aria-live="polite"></p>
+        </div>
+
+        <!-- Clean Code-Inspired Visual Card in Hero -->
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="code-card">
+            <div class="code-card-header">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+              <span class="code-filename">developer.js</span>
+            </div>
+            <pre class="code-body"><code><span class="code-keyword">const</span> developer = {
+  <span class="code-prop">name</span>: <span class="code-string">"Mayur Karkare"</span>,
+  <span class="code-prop">role</span>: <span class="code-string">"Frontend Developer"</span>,
+  <span class="code-prop">focus</span>: <span class="code-string">"React.js &amp; JavaScript"</span>,
+  <span class="code-prop">location</span>: <span class="code-string">"Roha, Maharashtra"</span>,
+  <span class="code-prop">openToWork</span>: <span class="code-bool">true</span>
+};</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT SECTION -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Get to know me</p>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text card reveal">
+            <h3>Who I Am</h3>
+            <p>
+              I'm <strong>Mayur Karkare</strong>, a recent <strong>B.Sc. IT</strong>
+              graduate from <strong>Roha, Maharashtra</strong>. I build responsive
+              web apps with React.js and JavaScript, focusing on clean interfaces,
+              reusable components, and smooth user experiences.
+            </p>
+            <p>
+              I enjoy turning ideas into interactive web applications, integrating
+              REST APIs, and continuously learning modern frontend and backend
+              fundamentals.
+            </p>
+            <div class="about-links">
+              <a
+                href="https://github.com/karkaremayur622"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-sm"
+              >
+                Visit My GitHub
+              </a>
+            </div>
+          </div>
+
+          <div class="about-details card reveal">
+            <h3>Quick Info</h3>
+            <ul class="info-list">
+              <li>
+                <span class="info-label">Role</span>
+                <span class="info-value">Frontend Developer (React.js)</span>
+              </li>
+              <li>
+                <span class="info-label">Education</span>
+                <span class="info-value">B.Sc. Information Technology</span>
+              </li>
+              <li>
+                <span class="info-label">Location</span>
+                <span class="info-value">Roha, Maharashtra</span>
+              </li>
+              <li>
+                <span class="info-label">Languages</span>
+                <span class="info-value">English, Hindi, Marathi</span>
+              </li>
+              <li>
+                <span class="info-label">GitHub</span>
+                <span class="info-value">
+                  <a
+                    href="https://github.com/karkaremayur622"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-link"
+                  >
+                    github.com/karkaremayur622
+                  </a>
+                </span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SKILLS SECTION -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">What I work with</p>
+          <h2 class="section-title">Skills</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card card reveal">
+            <span class="skill-badge">Frontend</span>
+            <h3>React.js</h3>
+            <p>Building component-based UIs, managing state, and creating interactive SPAs.</p>
+          </article>
+
+          <article class="skill-card card reveal">
+            <span class="skill-badge">Language</span>
+            <h3>JavaScript (ES6+)</h3>
+            <p>Modern syntax, DOM manipulation, async/await, and array methods.</p>
+          </article>
+
+          <article class="skill-card card reveal">
+            <span class="skill-badge">Markup</span>
+            <h3>HTML5</h3>
+            <p>Semantic elements, accessible structure, and clean page layouts.</p>
+          </article>
+
+          <article class="skill-card card reveal">
+            <span class="skill-badge">Styling</span>
+            <h3>CSS3</h3>
+            <p>Flexbox, CSS Grid, responsive design, animations, and custom themes.</p>
+          </article>
+
+          <article class="skill-card card reveal">
+            <span class="skill-badge">Backend Basics</span>
+            <h3>Node.js / Express.js</h3>
+            <p>Basic server setup, routing, and understanding full-stack workflows.</p>
+          </article>
+
+          <article class="skill-card card reveal">
+            <span class="skill-badge">Data</span>
+            <h3>REST API Integration</h3>
+            <p>Fetching external JSON data, handling loading states, and error handling.</p>
+          </article>
+
+          <article class="skill-card card reveal">
+            <span class="skill-badge">Version Control</span>
+            <h3>Git / GitHub</h3>
+            <p>Tracking code changes, branching, commits, and collaborative repositories.</p>
+          </article>
+
+          <article class="skill-card card reveal">
+            <span class="skill-badge">Hosting</span>
+            <h3>Vercel Deployment</h3>
+            <p>Deploying frontend projects with fast previews and production builds.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROJECTS SECTION -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Featured Work</p>
+          <h2 class="section-title">Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: React Movie App -->
+          <article class="project-card card reveal">
+            <div class="project-banner project-banner-1" aria-hidden="true">
+              <span class="project-icon">🎬</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">React Movie App</h3>
+              <p class="project-description">
+                Movie search and details app using the TMDB API. Browse trending
+                titles, search movies in real time, and view ratings and summaries.
+              </p>
+
+              <!-- Tech Used Tags -->
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>React.js</li>
+                <li>JavaScript</li>
+                <li>TMDB API</li>
+                <li>CSS</li>
+              </ul>
+
+              <!-- Action Buttons (Placeholder "#" links) -->
+              <div class="project-actions">
+                <a href="https://github.com/karkaremayur622/CineVerse-Movie-App" class="btn btn-secondary btn-sm" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://karkaremayur622.github.io/CineVerse-Movie-App/" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: E-commerce Website -->
+          <article class="project-card card reveal">
+            <div class="project-banner project-banner-2" aria-hidden="true">
+              <span class="project-icon">🛒</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">E-commerce Website</h3>
+              <p class="project-description">
+                Online store with product listing and cart. Users can browse
+                products, add or remove items, and see updated cart totals.
+              </p>
+
+              <!-- Tech Used Tags -->
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>React.js</li>
+                <li>JavaScript</li>
+                <li>CSS</li>
+              </ul>
+
+              <!-- Action Buttons (Placeholder "#" links) -->
+              <div class="project-actions">
+                <a href="https://github.com/karkaremayur622/Ecommerce-website" class="btn btn-secondary btn-sm">GitHub</a>
+                <a href="https://karkaremayur622.github.io/Ecommerce-website/" class="btn btn-primary btn-sm">Live Demo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CONTACT SECTION -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Let's connect</p>
+          <h2 class="section-title">Contact Me</h2>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info & Social Links -->
+          <div class="contact-info card reveal">
+            <h3>Get in Touch</h3>
+            <p>
+              I'm currently looking for Frontend Developer (React.js) opportunities
+              and projects. Feel free to send a message or connect with me online!
+            </p>
+
+            <div class="social-links">
+              <a
+                href="https://github.com/karkaremayur622"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link"
+              >
+                <!-- GitHub SVG Icon -->
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+                  ></path>
+                </svg>
+                <span>GitHub</span>
+              </a>
+
+              <!-- Replace "#" with your LinkedIn profile URL -->
+              <a href="#" class="social-link" aria-label="LinkedIn profile">
+                <!-- LinkedIn SVG Icon -->
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                  ></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Form with JavaScript Validation -->
+          <form class="contact-form card reveal" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Your full name"
+                autocomplete="name"
+                required
+              />
+              <small class="error-message" id="name-error" aria-live="polite"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+              <small class="error-message" id="email-error" aria-live="polite"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+              <small class="error-message" id="message-error" aria-live="polite"></small>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Send Message
+            </button>
+
+            <!-- Form submission success feedback -->
+            <div
+              class="form-success"
+              id="form-success"
+              role="status"
+              aria-live="polite"
+              hidden
+            >
+              Thank you! Your message has been validated and received. I will get
+              back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="current-year"></span> Mayur Karkare. Built with HTML, CSS &amp; JavaScript.</p>
+      <a href="#home" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Link to external JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
